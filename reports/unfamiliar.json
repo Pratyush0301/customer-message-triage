@@ -1,0 +1,110 @@
+{
+  "average": {
+    "TF-IDF + logistic regression": {
+      "accuracy_on_familiar": 0.9144280713083462,
+      "familiar_routed": 0.9089727683690073,
+      "unfamiliar_routed_anyway": 0.47368255528363035,
+      "accuracy_of_routed_all_messages": 0.8733152021323148,
+      "separation_auroc": 0.8628818400512036
+    },
+    "Transformer": {
+      "accuracy_on_familiar": 0.9315813944556538,
+      "familiar_routed": 0.9641360717401257,
+      "unfamiliar_routed_anyway": 0.6427500032133299,
+      "accuracy_of_routed_all_messages": 0.8538634360430684,
+      "separation_auroc": 0.8490558904233749
+    }
+  },
+  "rounds": [
+    {
+      "hidden_intents": [
+        "Refund_not_showing_up",
+        "cash_withdrawal_not_recognised",
+        "declined_card_payment",
+        "direct_debit_payment_not_recognised",
+        "exchange_rate",
+        "getting_spare_card",
+        "pending_top_up",
+        "receiving_money",
+        "terminate_account",
+        "top_up_by_card_charge",
+        "top_up_by_cash_or_cheque"
+      ],
+      "unfamiliar_messages": 295,
+      "TF-IDF + logistic regression": {
+        "accuracy_on_familiar": 0.9178885630498533,
+        "familiar_routed": 0.910850439882698,
+        "unfamiliar_routed_anyway": 0.4915254237288136,
+        "accuracy_of_routed_all_messages": 0.8692579505300353,
+        "separation_auroc": 0.8636472985734878
+      },
+      "Transformer": {
+        "accuracy_on_familiar": 0.9278592375366569,
+        "familiar_routed": 0.9571847507331378,
+        "unfamiliar_routed_anyway": 0.5796610169491525,
+        "accuracy_of_routed_all_messages": 0.8602329450915142,
+        "separation_auroc": 0.8209075997813013
+      }
+    },
+    {
+      "hidden_intents": [
+        "atm_support",
+        "balance_not_updated_after_cheque_or_cash_deposit",
+        "card_payment_not_recognised",
+        "card_payment_wrong_exchange_rate",
+        "contactless_not_working",
+        "country_support",
+        "declined_cash_withdrawal",
+        "lost_or_stolen_card",
+        "transfer_timing",
+        "verify_my_identity",
+        "wrong_exchange_rate_for_cash_withdrawal"
+      ],
+      "unfamiliar_messages": 283,
+      "TF-IDF + logistic regression": {
+        "accuracy_on_familiar": 0.9138031450203844,
+        "familiar_routed": 0.9062317996505533,
+        "unfamiliar_routed_anyway": 0.4911660777385159,
+        "accuracy_of_routed_all_messages": 0.8725663716814159,
+        "separation_auroc": 0.8583012115387386
+      },
+      "Transformer": {
+        "accuracy_on_familiar": 0.9289458357600466,
+        "familiar_routed": 0.9598136284216657,
+        "unfamiliar_routed_anyway": 0.6431095406360424,
+        "accuracy_of_routed_all_messages": 0.8557377049180328,
+        "separation_auroc": 0.8545062778986277
+      }
+    },
+    {
+      "hidden_intents": [
+        "activate_my_card",
+        "age_limit",
+        "automatic_top_up",
+        "cash_withdrawal_charge",
+        "declined_transfer",
+        "get_physical_card",
+        "lost_or_stolen_phone",
+        "request_refund",
+        "top_up_limits",
+        "top_up_reverted",
+        "verify_top_up"
+      ],
+      "unfamiliar_messages": 292,
+      "TF-IDF + logistic regression": {
+        "accuracy_on_familiar": 0.9115925058548009,
+        "familiar_routed": 0.9098360655737705,
+        "unfamiliar_routed_anyway": 0.4383561643835616,
+        "accuracy_of_routed_all_messages": 0.8781212841854935,
+        "separation_auroc": 0.8666970100413846
+      },
+      "Transformer": {
+        "accuracy_on_familiar": 0.9379391100702577,
+        "familiar_routed": 0.9754098360655737,
+        "unfamiliar_routed_anyway": 0.7054794520547946,
+        "accuracy_of_routed_all_messages": 0.8456196581196581,
+        "separation_auroc": 0.871753793590196
+      }
+    }
+  ]
+}

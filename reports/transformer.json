@@ -1,0 +1,130 @@
+{
+  "model": "distilbert/distilroberta-base",
+  "revision": "fb53ab8802853c8e4fbdbcd0529f21fc6f459b2b",
+  "settings": {
+    "model": "distilbert/distilroberta-base",
+    "revision": "main",
+    "runs": 3,
+    "epochs": 5,
+    "batch_size": 32,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_fraction": 0.1,
+    "max_length": 128
+  },
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.27.0"
+  },
+  "runs": [
+    {
+      "seed": 42,
+      "training_minutes": 1.5380130483332324,
+      "accuracy": 0.9275,
+      "accuracy_95_interval": [
+        0.916,
+        0.938
+      ],
+      "macro_f1": 0.9250247005688886,
+      "mean_confidence": 0.9068804979324341,
+      "calibration_error": 0.023524795919656723,
+      "target_accuracy": 0.95,
+      "share_routed_at_target": 0.9605,
+      "threshold": 0.5313423275947571
+    },
+    {
+      "seed": 43,
+      "training_minutes": 1.4962722999999338,
+      "accuracy": 0.927,
+      "accuracy_95_interval": [
+        0.915,
+        0.938
+      ],
+      "macro_f1": 0.9248662098191843,
+      "mean_confidence": 0.9056007266044617,
+      "calibration_error": 0.026002157568931563,
+      "target_accuracy": 0.95,
+      "share_routed_at_target": 0.955,
+      "threshold": 0.5264531970024109
+    },
+    {
+      "seed": 44,
+      "training_minutes": 1.5527375499999228,
+      "accuracy": 0.929,
+      "accuracy_95_interval": [
+        0.918,
+        0.94
+      ],
+      "macro_f1": 0.9270937206049321,
+      "mean_confidence": 0.9038125276565552,
+      "calibration_error": 0.027447971224784866,
+      "target_accuracy": 0.95,
+      "share_routed_at_target": 0.961,
+      "threshold": 0.5105456709861755
+    }
+  ],
+  "speed": {
+    "milliseconds_per_message_gpu": 5.840599995281082,
+    "milliseconds_per_message_cpu": 19.888549999450333,
+    "parameters_millions": 82.177613
+  },
+  "accuracy_minus_baseline": {
+    "difference": 0.0145,
+    "interval_95": [
+      0.0035,
+      0.025012499999999934
+    ]
+  },
+  "most_common_mistakes": [
+    {
+      "true": "declined_transfer",
+      "predicted": "failed_transfer",
+      "count": 5
+    },
+    {
+      "true": "top_up_reverted",
+      "predicted": "top_up_failed",
+      "count": 4
+    },
+    {
+      "true": "balance_not_updated_after_bank_transfer",
+      "predicted": "pending_transfer",
+      "count": 4
+    },
+    {
+      "true": "card_arrival",
+      "predicted": "card_delivery_estimate",
+      "count": 3
+    },
+    {
+      "true": "top_up_reverted",
+      "predicted": "pending_top_up",
+      "count": 3
+    },
+    {
+      "true": "unable_to_verify_identity",
+      "predicted": "why_verify_identity",
+      "count": 3
+    },
+    {
+      "true": "declined_transfer",
+      "predicted": "beneficiary_not_allowed",
+      "count": 3
+    },
+    {
+      "true": "transfer_fee_charged",
+      "predicted": "card_payment_fee_charged",
+      "count": 3
+    },
+    {
+      "true": "wrong_exchange_rate_for_cash_withdrawal",
+      "predicted": "card_payment_wrong_exchange_rate",
+      "count": 3
+    },
+    {
+      "true": "card_payment_wrong_exchange_rate",
+      "predicted": "exchange_charge",
+      "count": 2
+    }
+  ]
+}

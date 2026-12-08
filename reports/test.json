@@ -1,0 +1,146 @@
+{
+  "test_messages": 3080,
+  "overlapping_messages": 25,
+  "models": {
+    "TF-IDF + logistic regression": {
+      "all": {
+        "messages": 3080,
+        "accuracy": 0.9107142857142857,
+        "accuracy_95_interval": [
+          0.9006493506493507,
+          0.9204545454545454
+        ],
+        "macro_f1": 0.9106235170351427,
+        "calibration_error": 0.11101691113209113,
+        "thresholds": {
+          "aim_96%": {
+            "threshold": 0.452122206435044,
+            "share_routed": 0.8811688311688312,
+            "accuracy_of_routed": 0.9561532792925571,
+            "accuracy_of_routed_95_interval": [
+              0.948415622697126,
+              0.9635224760501105
+            ]
+          },
+          "aim_95%": {
+            "threshold": 0.403998726017447,
+            "share_routed": 0.9003246753246753,
+            "accuracy_of_routed": 0.9513162639740353,
+            "accuracy_of_routed_95_interval": [
+              0.9430219978362784,
+              0.9596105301117923
+            ]
+          }
+        }
+      },
+      "without_overlap": {
+        "messages": 3055,
+        "accuracy": 0.9099836333878887,
+        "accuracy_95_interval": [
+          0.900163666121113,
+          0.9194762684124387
+        ],
+        "macro_f1": 0.9098482148066287,
+        "calibration_error": 0.11155781343306216,
+        "thresholds": {
+          "aim_96%": {
+            "threshold": 0.452122206435044,
+            "share_routed": 0.8801963993453356,
+            "accuracy_of_routed": 0.9557456303458535,
+            "accuracy_of_routed_95_interval": [
+              0.9483079211602826,
+              0.9635552249907029
+            ]
+          },
+          "aim_95%": {
+            "threshold": 0.403998726017447,
+            "share_routed": 0.8995090016366613,
+            "accuracy_of_routed": 0.9508733624454149,
+            "accuracy_of_routed_95_interval": [
+              0.9428675400291121,
+              0.9588791848617176
+            ]
+          }
+        }
+      }
+    },
+    "Transformer": {
+      "all": {
+        "messages": 3080,
+        "accuracy": 0.9288961038961039,
+        "accuracy_95_interval": [
+          0.919797077922078,
+          0.937987012987013
+        ],
+        "macro_f1": 0.9286696518527919,
+        "calibration_error": 0.02699748058017197,
+        "thresholds": {
+          "aim_96%": {
+            "threshold": 0.630157470703125,
+            "share_routed": 0.9337662337662338,
+            "accuracy_of_routed": 0.9600139082058414,
+            "accuracy_of_routed_95_interval": [
+              0.952712100139082,
+              0.9666203059805285
+            ]
+          },
+          "aim_95%": {
+            "threshold": 0.5313423275947571,
+            "share_routed": 0.9568181818181818,
+            "accuracy_of_routed": 0.9521547336274178,
+            "accuracy_of_routed_95_interval": [
+              0.9440108585001696,
+              0.9596199524940617
+            ]
+          }
+        }
+      },
+      "without_overlap": {
+        "messages": 3055,
+        "accuracy": 0.9283142389525368,
+        "accuracy_95_interval": [
+          0.9188134206219313,
+          0.937152209492635
+        ],
+        "macro_f1": 0.9281977564917786,
+        "calibration_error": 0.026855829938538904,
+        "thresholds": {
+          "aim_96%": {
+            "threshold": 0.630157470703125,
+            "share_routed": 0.9332242225859247,
+            "accuracy_of_routed": 0.9596632760434936,
+            "accuracy_of_routed_95_interval": [
+              0.952648193616275,
+              0.966678358470712
+            ]
+          },
+          "aim_95%": {
+            "threshold": 0.5313423275947571,
+            "share_routed": 0.9564648117839607,
+            "accuracy_of_routed": 0.9517453798767967,
+            "accuracy_of_routed_95_interval": [
+              0.9438740588637919,
+              0.95927446954141
+            ]
+          }
+        }
+      }
+    }
+  },
+  "transformer_minus_benchmark": {
+    "accuracy": {
+      "difference": 0.01818181818181818,
+      "interval_95": [
+        0.008441558441558441,
+        0.02727272727272727
+      ]
+    },
+    "share_routed_main_threshold": {
+      "difference": 0.052597402597402594,
+      "interval_95": [
+        0.04090909090909091,
+        0.06396103896103895
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "train_rows": 10003,
+  "test_rows": 3080,
+  "intents": 77,
+  "train_per_intent_min_max": [
+    35,
+    187
+  ],
+  "test_per_intent_min_max": [
+    40,
+    40
+  ],
+  "train_repeated_messages": 31,
+  "train_messages_with_two_labels": 1,
+  "test_messages_also_in_train": 25,
+  "words_median_p95_max": [
+    10,
+    28,
+    79
+  ]
+}

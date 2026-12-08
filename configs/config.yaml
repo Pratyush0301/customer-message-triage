@@ -1,0 +1,45 @@
+seed: 42
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  reports_dir: reports
+  models_dir: models
+  logs_dir: logs
+
+data:
+  base_url: https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/master/banking_data
+  files: [train.csv, test.csv, categories.json]
+  # Counts stated by the publisher; the download step checks them.
+  train_rows: 10003
+  test_rows: 3080
+  intents: 77
+  # Recorded at the first download (2026-12-08), so a changed file is noticed.
+  sha256:
+    train.csv: b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b
+    test.csv: d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d
+    categories.json: 53261da888122daf2d120d925458631d9619e15d82e56052e7a42e535ce32b63
+
+split:
+  validation_fraction: 0.2   # taken from the training file, stratified by intent
+
+routing:
+  target_accuracy: 0.95      # assumed accuracy required of automatically routed messages
+
+transformer:
+  model: distilbert/distilroberta-base   # Apache 2.0
+  revision: fb53ab8802853c8e4fbdbcd0529f21fc6f459b2b   # the version first used, 2026-12-08
+  runs: 3                    # different seeds, to show how much results vary
+  # Common fine-tuning values, fixed before seeing any validation score.
+  epochs: 5
+  batch_size: 32
+  learning_rate: 0.00005
+  weight_decay: 0.01
+  warmup_fraction: 0.1
+  max_length: 128
+
+llm:
+  model: Qwen/Qwen3.5-2B     # Apache 2.0
+  revision: 15852e8c16360a2fea060d615a32b45270f8a8fc   # the version first used, 2026-12-08
+  examples: 10               # similar training messages shown in the second prompt style
+  batch_size: 1              # padding shifted this model's scores slightly in larger batches

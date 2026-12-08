@@ -1,0 +1,66 @@
+{
+  "removed_conflicting_rows": 2,
+  "train_rows": 8001,
+  "validation_rows": 2000,
+  "train_per_intent_min_max": [
+    28,
+    150
+  ],
+  "validation_per_intent_min_max": [
+    7,
+    37
+  ],
+  "validation_intents": 77,
+  "most_similar_intents": [
+    {
+      "intent_a": "card_payment_wrong_exchange_rate",
+      "intent_b": "wrong_exchange_rate_for_cash_withdrawal",
+      "similarity": 0.811
+    },
+    {
+      "intent_a": "pending_top_up",
+      "intent_b": "top_up_failed",
+      "similarity": 0.75
+    },
+    {
+      "intent_a": "top_up_failed",
+      "intent_b": "top_up_reverted",
+      "similarity": 0.743
+    },
+    {
+      "intent_a": "verify_my_identity",
+      "intent_b": "why_verify_identity",
+      "similarity": 0.735
+    },
+    {
+      "intent_a": "getting_virtual_card",
+      "intent_b": "virtual_card_not_working",
+      "similarity": 0.708
+    },
+    {
+      "intent_a": "pending_top_up",
+      "intent_b": "top_up_reverted",
+      "similarity": 0.69
+    },
+    {
+      "intent_a": "declined_card_payment",
+      "intent_b": "reverted_card_payment?",
+      "similarity": 0.682
+    },
+    {
+      "intent_a": "top_up_failed",
+      "intent_b": "topping_up_by_card",
+      "similarity": 0.675
+    },
+    {
+      "intent_a": "card_payment_fee_charged",
+      "intent_b": "transfer_fee_charged",
+      "similarity": 0.666
+    },
+    {
+      "intent_a": "card_payment_fee_charged",
+      "intent_b": "cash_withdrawal_charge",
+      "similarity": 0.665
+    }
+  ]
+}

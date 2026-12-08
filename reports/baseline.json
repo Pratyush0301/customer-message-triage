@@ -1,0 +1,105 @@
+{
+  "search": [
+    {
+      "features": "words",
+      "C": 1.0,
+      "macro_f1": 0.82258566534473
+    },
+    {
+      "features": "words",
+      "C": 10.0,
+      "macro_f1": 0.8641236749382193
+    },
+    {
+      "features": "words",
+      "C": 50.0,
+      "macro_f1": 0.8686063698298625
+    },
+    {
+      "features": "words_and_characters",
+      "C": 1.0,
+      "macro_f1": 0.8743203560445547
+    },
+    {
+      "features": "words_and_characters",
+      "C": 10.0,
+      "macro_f1": 0.8915809884288185
+    },
+    {
+      "features": "words_and_characters",
+      "C": 50.0,
+      "macro_f1": 0.8905648656484232
+    }
+  ],
+  "chosen": {
+    "features": "words_and_characters",
+    "C": 10.0,
+    "macro_f1": 0.8915809884288185
+  },
+  "validation": {
+    "accuracy": 0.913,
+    "accuracy_95_interval": [
+      0.901,
+      0.9255
+    ],
+    "macro_f1": 0.9093681739088121,
+    "mean_confidence": 0.7952975642280075,
+    "calibration_error": 0.11808035869625509,
+    "target_accuracy": 0.95,
+    "share_routed_at_target": 0.905,
+    "threshold": 0.403998726017447,
+    "milliseconds_per_message": 1.1521499982336536,
+    "most_common_mistakes": [
+      {
+        "true": "top_up_reverted",
+        "predicted": "top_up_failed",
+        "count": 5
+      },
+      {
+        "true": "card_arrival",
+        "predicted": "card_delivery_estimate",
+        "count": 4
+      },
+      {
+        "true": "exchange_via_app",
+        "predicted": "fiat_currency_support",
+        "count": 4
+      },
+      {
+        "true": "unable_to_verify_identity",
+        "predicted": "why_verify_identity",
+        "count": 4
+      },
+      {
+        "true": "declined_transfer",
+        "predicted": "failed_transfer",
+        "count": 4
+      },
+      {
+        "true": "card_not_working",
+        "predicted": "declined_card_payment",
+        "count": 3
+      },
+      {
+        "true": "pending_top_up",
+        "predicted": "top_up_failed",
+        "count": 3
+      },
+      {
+        "true": "transfer_fee_charged",
+        "predicted": "card_payment_fee_charged",
+        "count": 3
+      },
+      {
+        "true": "balance_not_updated_after_bank_transfer",
+        "predicted": "pending_transfer",
+        "count": 3
+      },
+      {
+        "true": "card_payment_wrong_exchange_rate",
+        "predicted": "exchange_charge",
+        "count": 2
+      }
+    ]
+  }
+}

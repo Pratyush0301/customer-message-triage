@@ -1,0 +1,100 @@
+{
+  "TF-IDF + logistic regression": {
+    "temperature_from_all_validation": 0.6341392805495628,
+    "raw": {
+      "mean_confidence": 0.7952975642280075,
+      "calibration_error": 0.11808035869625509,
+      "share_routed_same_messages": 0.905,
+      "threshold": 0.403998726017447,
+      "held_out_check": {
+        "share_routed": {
+          "mean": 0.90365,
+          "range_90": [
+            0.878,
+            0.927
+          ]
+        },
+        "accuracy_of_routed": {
+          "mean": 0.950708089055599,
+          "range_90": [
+            0.9335295175243776,
+            0.9685977383416221
+          ]
+        },
+        "target_met_fraction": 0.526
+      }
+    },
+    "scaled": {
+      "mean_confidence": 0.9097560698206323,
+      "calibration_error": 0.020043152792690012,
+      "share_routed_same_messages": 0.92,
+      "threshold": 0.6016204631725268,
+      "held_out_check": {
+        "share_routed": {
+          "mean": 0.918578,
+          "range_90": [
+            0.893,
+            0.9400999999999998
+          ]
+        },
+        "accuracy_of_routed": {
+          "mean": 0.9504192736947648,
+          "range_90": [
+            0.9336010370921497,
+            0.9689251410726195
+          ]
+        },
+        "target_met_fraction": 0.514
+      }
+    }
+  },
+  "Transformer": {
+    "temperature_from_all_validation": 0.871011702812866,
+    "raw": {
+      "mean_confidence": 0.9068804979324341,
+      "calibration_error": 0.023524795919656723,
+      "share_routed_same_messages": 0.9605,
+      "threshold": 0.5313423275947571,
+      "held_out_check": {
+        "share_routed": {
+          "mean": 0.958928,
+          "range_90": [
+            0.941,
+            0.977
+          ]
+        },
+        "accuracy_of_routed": {
+          "mean": 0.9503466709232811,
+          "range_90": [
+            0.9341863371417211,
+            0.9641369107165881
+          ]
+        },
+        "target_met_fraction": 0.54
+      }
+    },
+    "scaled": {
+      "mean_confidence": 0.938564260840416,
+      "calibration_error": 0.013171043306589088,
+      "share_routed_same_messages": 0.9615,
+      "threshold": 0.5957149863243103,
+      "held_out_check": {
+        "share_routed": {
+          "mean": 0.95934,
+          "range_90": [
+            0.941,
+            0.977
+          ]
+        },
+        "accuracy_of_routed": {
+          "mean": 0.9502433033764485,
+          "range_90": [
+            0.933254577828907,
+            0.9648954823976305
+          ]
+        },
+        "target_met_fraction": 0.538
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "model": "Qwen/Qwen3.5-2B",
+  "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "settings": {
+    "model": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "examples": 10,
+    "batch_size": 1
+  },
+  "peak_gpu_gigabytes": 3.954698752,
+  "results": {
+    "no_examples": {
+      "accuracy": 0.5255,
+      "accuracy_95_interval": [
+        0.504,
+        0.5465125
+      ],
+      "macro_f1": 0.5167292794934033,
+      "mean_confidence": 0.6818713028281927,
+      "calibration_error": 0.15637130282819273,
+      "target_accuracy": 0.95,
+      "share_routed_at_target": 0.1165,
+      "threshold": 0.9756497740745544,
+      "batch_minutes": 16.67819917499995,
+      "milliseconds_per_message_gpu": 374.24545000249054,
+      "accuracy_minus_transformer": {
+        "difference": -0.402,
+        "interval_95": [
+          -0.424,
+          -0.38
+        ]
+      }
+    },
+    "similar_examples": {
+      "accuracy": 0.7825,
+      "accuracy_95_interval": [
+        0.764,
+        0.7995125
+      ],
+      "macro_f1": 0.7804664029232052,
+      "mean_confidence": 0.7498477111160755,
+      "calibration_error": 0.051605431675910945,
+      "target_accuracy": 0.95,
+      "share_routed_at_target": 0.536,
+      "threshold": 0.7805023193359375,
+      "batch_minutes": 17.513969413333204,
+      "milliseconds_per_message_gpu": 479.645100000198,
+      "accuracy_minus_transformer": {
+        "difference": -0.145,
+        "interval_95": [
+          -0.162,
+          -0.1285
+        ]
+      }
+    }
+  }
+}

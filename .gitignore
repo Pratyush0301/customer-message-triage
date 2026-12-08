@@ -1,0 +1,22 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data and models: rebuilt by the scripts, not committed
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/
+
+# Logs, secrets, editors
+logs/
+reports/.test_set_used
+.env
+.vscode/
+.idea/
