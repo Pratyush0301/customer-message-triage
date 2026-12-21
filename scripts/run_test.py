@@ -97,9 +97,7 @@ def main() -> None:
         "models": results,
         "transformer_minus_benchmark": {
             "accuracy": paired_difference(hits[new], hits[old], config.seed),
-            "share_routed_main_threshold": paired_difference(
-                routed[new], routed[old], config.seed
-            ),
+            "share_routed_main_threshold": paired_difference(routed[new], routed[old], config.seed),
         },
     }
     (reports / "test.json").write_text(json.dumps(output, indent=2), encoding="utf-8")

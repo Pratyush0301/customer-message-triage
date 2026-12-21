@@ -37,9 +37,7 @@ def main() -> None:
     if args.sample:
         valid = valid.head(args.sample)
     categories = sorted(load_categories(config.paths["raw_dir"] / "categories.json"))
-    folder = fetch_model(
-        settings["model"], settings["revision"], config.paths["models_dir"] / "hf"
-    )
+    folder = fetch_model(settings["model"], settings["revision"], config.paths["models_dir"] / "hf")
     model, tokenizer = load(folder, device)
     texts = valid["text"].tolist()
     examples = {

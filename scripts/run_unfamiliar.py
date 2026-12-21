@@ -45,9 +45,7 @@ def main() -> None:
     chosen = json.loads((reports / "baseline.json").read_text(encoding="utf-8"))["chosen"]
     settings = config.transformer
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    folder = fetch_model(
-        settings["model"], settings["revision"], config.paths["models_dir"] / "hf"
-    )
+    folder = fetch_model(settings["model"], settings["revision"], config.paths["models_dir"] / "hf")
     target = config.routing["target_accuracy"]
     truth = valid["category"].to_numpy()
 
@@ -92,10 +90,7 @@ def main() -> None:
         rounds.append(result)
 
     average = {
-        label: {
-            key: float(np.mean([r[label][key] for r in rounds]))
-            for key in rounds[0][label]
-        }
+        label: {key: float(np.mean([r[label][key] for r in rounds])) for key in rounds[0][label]}
         for label in ("TF-IDF + logistic regression", "Transformer")
     }
     plot_unfamiliar(pooled[True], pooled[False], reports / "figures" / "unfamiliar.png")

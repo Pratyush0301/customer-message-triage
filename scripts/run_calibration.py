@@ -37,9 +37,7 @@ def main() -> None:
     }
 
     target = config.routing["target_accuracy"]
-    folds = list(
-        StratifiedKFold(2, shuffle=True, random_state=config.seed).split(truth, truth)
-    )
+    folds = list(StratifiedKFold(2, shuffle=True, random_state=config.seed).split(truth, truth))
     results, curves = {}, {}
     for name, probability in models.items():
         scaled = np.empty_like(probability, dtype=float)

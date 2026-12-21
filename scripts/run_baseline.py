@@ -48,9 +48,7 @@ def main() -> None:
     predicted = model.classes_[probability.argmax(axis=1)]
     confidence = probability.max(axis=1)
     truth = valid["category"].to_numpy()
-    result = evaluate(
-        truth, predicted, confidence, config.routing["target_accuracy"], config.seed
-    )
+    result = evaluate(truth, predicted, confidence, config.routing["target_accuracy"], config.seed)
 
     timings = []
     for text in valid["text"].head(200):  # one message at a time, as in live routing

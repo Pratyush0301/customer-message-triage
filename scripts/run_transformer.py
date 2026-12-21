@@ -44,9 +44,7 @@ def main() -> None:
     index = {name: i for i, name in enumerate(names)}
     labels = train_set["category"].map(index).to_numpy()
     truth = valid["category"].to_numpy()
-    folder = fetch_model(
-        settings["model"], settings["revision"], config.paths["models_dir"] / "hf"
-    )
+    folder = fetch_model(settings["model"], settings["revision"], config.paths["models_dir"] / "hf")
     logger.info("Model revision %s on %s", folder.name, device)
 
     target = config.routing["target_accuracy"]

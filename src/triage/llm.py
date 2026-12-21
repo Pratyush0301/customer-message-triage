@@ -22,9 +22,7 @@ def similar_examples(
     known = vectoriser.fit_transform(train["text"])
     similarity = (vectoriser.transform(texts) @ known.T).toarray()
     pairs = list(zip(train["text"], train["category"], strict=True))
-    return [
-        [pairs[i] for i in np.argsort(row, kind="stable")[-count:]] for row in similarity
-    ]
+    return [[pairs[i] for i in np.argsort(row, kind="stable")[-count:]] for row in similarity]
 
 
 def build_messages(
@@ -89,9 +87,9 @@ def classify(
         )
         for c in conversations
     ]
-    batch = tokenizer(
-        prompts, return_tensors="pt", padding=True, add_special_tokens=False
-    ).to(device)
+    batch = tokenizer(prompts, return_tensors="pt", padding=True, add_special_tokens=False).to(
+        device
+    )
     start = batch["input_ids"].shape[1]
     output = model.generate(
         **batch,
@@ -108,9 +106,7 @@ def classify(
     )
     names = {tuple(sequence): name for name, sequence in answers.items()}
     new_tokens = output.sequences[:, start:]
-    logs = torch.stack(
-        [score.float().log_softmax(dim=-1) for score in output.scores], dim=1
-    )
+    logs = torch.stack([score.float().log_softmax(dim=-1) for score in output.scores], dim=1)
     predicted, confidence = [], []
     for row, tokens in enumerate(new_tokens.tolist()):
         length = tokens.index(end) + 1

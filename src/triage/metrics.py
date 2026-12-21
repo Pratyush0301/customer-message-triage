@@ -75,9 +75,7 @@ def score_at_thresholds(
     return result
 
 
-def paired_difference(
-    correct: np.ndarray, other: np.ndarray, seed: int, draws: int = 2000
-) -> dict:
+def paired_difference(correct: np.ndarray, other: np.ndarray, seed: int, draws: int = 2000) -> dict:
     """Accuracy difference on the same messages, with a 95% bootstrap interval."""
     gap = correct.astype(float) - other.astype(float)
     rng = np.random.default_rng(seed)

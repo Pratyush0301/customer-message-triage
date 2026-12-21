@@ -85,7 +85,5 @@ def check_data(train: pd.DataFrame, test: pd.DataFrame, categories: list[str]) -
         "train_repeated_messages": int(train_key.duplicated().sum()),
         "train_messages_with_two_labels": int((labels_per_text > 1).sum()),
         "test_messages_also_in_train": int(test_key.isin(set(train_key)).sum()),
-        "words_median_p95_max": [
-            int(words.median()), int(words.quantile(0.95)), int(words.max())
-        ],
+        "words_median_p95_max": [int(words.median()), int(words.quantile(0.95)), int(words.max())],
     }

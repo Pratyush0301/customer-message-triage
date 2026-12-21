@@ -16,9 +16,7 @@ MODEL_FILES = ["*.json", "*.safetensors", "*.jinja", "merges.txt", "vocab*"]
 def fetch_model(name: str, revision: str, cache_dir: Path) -> Path:
     """Download the pretrained files once and return their folder."""
     return Path(
-        snapshot_download(
-            name, revision=revision, cache_dir=cache_dir, allow_patterns=MODEL_FILES
-        )
+        snapshot_download(name, revision=revision, cache_dir=cache_dir, allow_patterns=MODEL_FILES)
     )
 
 
